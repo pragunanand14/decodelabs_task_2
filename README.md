@@ -12,7 +12,7 @@ The objective of this project is to perform Exploratory Data Analysis (EDA) on a
 
 ## Dataset Information
 
-Dataset Name: `sales_dataset_35_rows.csv`
+Dataset Name: `sales_dataset.csv`
 
 Number of Records: 35
 
